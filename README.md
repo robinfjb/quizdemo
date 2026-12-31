@@ -9,7 +9,7 @@
 | ![搜索页](docs/screenshots/search_empty.png) | ![搜索结果-浅色](docs/screenshots/search_results_light.png) | ![搜索结果-暗色](docs/screenshots/search_results_dark.png) |
 
 | 详情页（浅色主题） | 详情页（暗色主题） |
-|:---:|:---:|:---:|
+|:---:|:---:|
 | ![详情-浅色](docs/screenshots/detail_light.png) | ![详情-暗色](docs/screenshots/detail_dark.png) |
 
 ## 功能特性
