@@ -37,8 +37,6 @@ PokeAPI GraphQL：
 https://graphql.pokeapi.co/v1beta2
 ```
 
-> 题目原始给的 `https://beta.pokeapi.co/graphql/v1beta` 已失效（HTTP 522），故使用 v1beta2 端点；schema 中字段与 `pokemon_v2_*` 前缀版本一一对应（如 `pokemon_v2_pokemonspecies` → `pokemonspecies`）。
-
 ## 项目结构
 
 ```
